@@ -1,0 +1,91 @@
+// Variables inspirées du repo de référence
+
+$font-primary: 'Manrope', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+$color-primary: #f1f8fc;
+$color-secondary: #0074c7;
+$color-blue: #00497c;
+$color-grey: #384050;
+$color-red: #cd2c2e;
+$color-green: #82b864;
+$color-black: black;
+$color-white: white;
+$color-star: #FFC107;
+
+$font-size-base: 16px;
+$font-size-sm: 14px;
+$font-size-lg: 18px;
+$font-size-xl: 24px;
+$font-size-xxl: 32px;
+
+$font-weight-regular: 400;
+$font-weight-medium: 500;
+$font-weight-bold: 700;
+
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 48px;
+
+$breakpoint-sm: 576px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 992px;
+$breakpoint-xl: 1200px;
+
+$radius-sm: 4px;
+$radius-md: 8px;
+$radius-lg: 16px;
+
+// Couleurs principales
+$primary-color: #0055A4;
+$secondary-color: #E53935;
+$accent-color: #FFD700;
+$light-color: #F5F5F5;
+$dark-color: #333333;
+$text-color: #333333;
+$text-light: #FFFFFF;
+$success-color: #4CAF50;
+$error-color: #F44336;
+$warning-color: #FF9800;
+$info-color: #2196F3;
+
+// Typographie (titres : même famille que le corps pour un rendu plus net)
+$font-secondary: $font-primary;
+
+// Espacements
+$spacing-unit: 8px;
+$spacing-small: $spacing-unit * 1;
+$spacing-medium: $spacing-unit * 2;
+$spacing-large: $spacing-unit * 3;
+$spacing-xlarge: $spacing-unit * 4;
+
+// Bordures
+$border-radius: 4px;
+$border-thin: 1px;
+$border-medium: 2px;
+$border-thick: 3px;
+
+// Ombre
+$shadow-light: 0 2px 4px rgba(0, 0, 0, 0.1);
+$shadow-medium: 0 4px 8px rgba(0, 0, 0, 0.1);
+$shadow-large: 0 8px 16px rgba(0, 0, 0, 0.1);
+
+// Transitions
+$transition-fast: all 0.2s ease;
+$transition-normal: all 0.3s ease;
+$transition-slow: all 0.5s ease;
+
+// Z-index
+$z-index-low: 100;
+$z-index-medium: 500;
+$z-index-high: 1000;
+$z-index-max: 9999;
+
+// Breakpoints
+$breakpoint-xs: 0;
+$breakpoint-sm: 576px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 992px;
+$breakpoint-xl: 1200px;
+$breakpoint-xxl: 1400px;

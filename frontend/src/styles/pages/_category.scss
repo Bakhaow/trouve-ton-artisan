@@ -1,0 +1,35 @@
+@import "../responsive";
+.category-page {
+  padding: $spacing-large 0;
+  min-height: 70vh;
+  
+  .page-title {
+    color: $primary-color;
+    margin-bottom: $spacing-xlarge;
+    text-align: center;
+  }
+  
+  .loading-container {
+    @include flex-column;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+    gap: $spacing-medium;
+  }
+  
+  .error-alert {
+    margin-top: $spacing-large;
+  }
+  
+  .artisans-grid {
+    margin-top: $spacing-large;
+  }
+  
+  @include xs {
+    padding: $spacing-medium 0;
+    
+    .page-title {
+      font-size: 1.8rem;
+    }
+  }
+}

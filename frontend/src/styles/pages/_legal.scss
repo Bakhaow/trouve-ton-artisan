@@ -1,0 +1,44 @@
+@import "../responsive";
+.legal-page {
+  padding: $spacing-large 0;
+  min-height: 70vh;
+  
+  .legal-paper {
+    padding: $spacing-xlarge;
+  }
+  
+  .legal-title {
+    color: $primary-color;
+    margin-bottom: $spacing-xlarge;
+    text-align: center;
+  }
+  
+  .legal-content {
+    line-height: 1.8;
+    color: $text-color;
+    
+    p {
+      margin-bottom: $spacing-medium;
+    }
+  }
+  
+  .legal-construction {
+    display: block;
+    text-align: center;
+    margin-top: $spacing-xlarge;
+    color: $text-color;
+    font-style: italic;
+  }
+  
+  @include xs {
+    padding: $spacing-medium 0;
+    
+    .legal-paper {
+      padding: $spacing-large $spacing-small;
+    }
+    
+    .legal-title {
+      font-size: 1.8rem;
+    }
+  }
+}

@@ -1,0 +1,90 @@
+@import "../responsive";
+.artisan-card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: $transition-fast;
+  border-radius: $border-radius;
+  overflow: hidden;
+  
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: $shadow-large;
+  }
+  
+  .artisan-card-media {
+    height: 180px;
+    object-fit: cover;
+  }
+  
+  .artisan-card-header {
+    @include flex-between;
+    margin-bottom: $spacing-small;
+    flex-wrap: wrap;
+    gap: $spacing-small;
+  }
+  
+  .artisan-card-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: $dark-color;
+    flex-grow: 1;
+    min-width: 0;
+    @include text-truncate;
+  }
+  
+  .artisan-speciality-chip {
+    background-color: $primary-color;
+    color: $text-light;
+    font-weight: 500;
+  }
+  
+  .artisan-card-rating {
+    @include flex-center;
+    gap: $spacing-small;
+    margin-bottom: $spacing-small;
+  }
+  
+  .artisan-card-city {
+    font-weight: 500;
+    color: $primary-color;
+    margin-bottom: $spacing-small;
+    display: block;
+  }
+  
+  .artisan-card-about {
+    color: $text-color;
+    margin-bottom: $spacing-medium;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  
+  .artisan-card-link {
+    display: inline-block;
+    color: $primary-color;
+    font-weight: 600;
+    text-decoration: none;
+    padding: $spacing-small $spacing-medium;
+    border: $border-thin solid $primary-color;
+    border-radius: $border-radius;
+    transition: $transition-fast;
+    align-self: flex-start;
+    
+    &:hover {
+      background-color: $primary-color;
+      color: $text-light;
+    }
+  }
+  
+  @include xs {
+    .artisan-card-media {
+      height: 140px;
+    }
+    
+    .artisan-card-title {
+      font-size: 1.1rem;
+    }
+  }
+}

@@ -1,0 +1,57 @@
+# Node modules
+node_modules/
+
+# Build outputs
+build/
+dist/
+frontend/dist/
+backend/dist/
+backend/build/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Database files
+*.sqlite
+*.sqlite3
+*.db
+backend/database.sqlite
+
+# Temp files
+*.tmp
+*.temp
+.cache/
+.npm/
+
+# Coverage reports
+coverage/
+.nyc_output/
+
+# Misc
+*.pid
+*.seed
+*.lock
+
+# Local overrides
+local/

@@ -1,0 +1,117 @@
+// Reset et styles de base
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: $font-primary;
+  color: $text-color;
+  background-color: $light-color;
+  line-height: 1.6;
+}
+
+// Typographie de base
+h1, h2, h3, h4, h5, h6 {
+  font-family: $font-secondary;
+  line-height: 1.2;
+  margin-bottom: $spacing-medium;
+  color: $dark-color;
+}
+
+h1 { font-size: 2.5rem; }
+h2 { font-size: 2rem; }
+h3 { font-size: 1.75rem; }
+h4 { font-size: 1.5rem; }
+h5 { font-size: 1.25rem; }
+h6 { font-size: 1rem; }
+
+p {
+  margin-bottom: $spacing-medium;
+}
+
+a {
+  color: $primary-color;
+  text-decoration: none;
+  transition: $transition-fast;
+  
+  &:hover {
+    color: darken($primary-color, 15%);
+    text-decoration: underline;
+  }
+}
+
+// Conteneurs
+.container {
+  padding: $spacing-medium;
+}
+
+// Boutons
+.button {
+  padding: $spacing-small $spacing-medium;
+  border-radius: $border-radius;
+  transition: $transition-fast;
+  cursor: pointer;
+  
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+}
+
+// Utilitaires
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.text-right { text-align: right; }
+
+.mt-1 { margin-top: $spacing-small; }
+.mt-2 { margin-top: $spacing-medium; }
+.mt-3 { margin-top: $spacing-large; }
+.mt-4 { margin-top: $spacing-xlarge; }
+
+.mb-1 { margin-bottom: $spacing-small; }
+.mb-2 { margin-bottom: $spacing-medium; }
+.mb-3 { margin-bottom: $spacing-large; }
+.mb-4 { margin-bottom: $spacing-xlarge; }
+
+.py-1 { padding-top: $spacing-small; padding-bottom: $spacing-small; }
+.py-2 { padding-top: $spacing-medium; padding-bottom: $spacing-medium; }
+.py-3 { padding-top: $spacing-large; padding-bottom: $spacing-large; }
+
+// Accessibilité de base
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: $dark-color;
+  color: white;
+  padding: $spacing-small;
+  z-index: $z-index-high;
+  
+  &:focus {
+    top: 0;
+  }
+}
+
+// Scrollbar personnalisée
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: $light-color;
+}
+
+::-webkit-scrollbar-thumb {
+  background: $primary-color;
+  border-radius: $border-radius;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: darken($primary-color, 15%);
+}

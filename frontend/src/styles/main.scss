@@ -1,0 +1,64 @@
+@use 'variables' as *;
+
+:root {
+  --tta-blue-deep: #00497c;
+  --tta-blue: #0074c7;
+  --bs-primary: #{$color-secondary};
+  --bs-primary-rgb: 0, 116, 199;
+  --bs-link-color: #{$color-secondary};
+  --bs-link-hover-color: #{$color-blue};
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: $font-primary;
+  color: $color-black;
+  background-color: $color-primary;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app > main {
+  flex: 1 0 auto;
+}
+
+a {
+  color: $color-secondary;
+  text-decoration: none;
+}
+
+// Variables et mixins
+@import 'variables';
+@import 'mixins';
+
+// Styles de base
+@import 'base';
+
+// Composants
+@import 'components/header';
+@import 'components/footer';
+@import 'components/artisan-card';
+@import 'components/contact-form';
+@import 'components/rating-stars';
+
+// Pages
+@import 'pages/home';
+@import 'pages/category';
+@import 'pages/artisan';
+@import 'pages/not-found';
+@import 'pages/legal';
+
+// Responsive
+@import 'responsive';
+
+// Accessibilité
+@import 'accessibility';

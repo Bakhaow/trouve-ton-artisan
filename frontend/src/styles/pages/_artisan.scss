@@ -1,0 +1,89 @@
+@import "../responsive";
+.artisan-page {
+  padding: $spacing-large 0;
+  
+  .artisan-info,
+  .contact-paper {
+    padding: $spacing-large;
+    margin-bottom: $spacing-large;
+  }
+  
+  .artisan-name {
+    color: $primary-color;
+    margin-bottom: $spacing-medium;
+  }
+  
+  .artisan-divider {
+    margin: $spacing-medium 0;
+  }
+  
+  .artisan-details {
+    @include flex-column;
+    gap: $spacing-small;
+    margin-bottom: $spacing-medium;
+  }
+  
+  .artisan-speciality-chip {
+    background-color: $primary-color;
+    color: $text-light;
+    font-weight: 500;
+    align-self: flex-start;
+  }
+  
+  .artisan-rating {
+    @include flex-center;
+    gap: $spacing-medium;
+    margin-bottom: $spacing-medium;
+  }
+  
+  .artisan-about {
+    margin-bottom: $spacing-medium;
+  }
+  
+  .contact-title {
+    color: $primary-color;
+    margin-bottom: $spacing-small;
+  }
+  
+  .contact-subtitle {
+    color: $text-color;
+    margin-bottom: $spacing-large;
+  }
+  
+  .contact-form {
+    margin-top: $spacing-medium;
+  }
+  
+  .form-alert {
+    margin-bottom: $spacing-medium;
+  }
+  
+  .submit-button {
+    margin-top: $spacing-small;
+  }
+  
+  @include xs {
+    padding: $spacing-medium 0;
+    
+    .artisan-info,
+    .contact-paper {
+      padding: $spacing-medium;
+    }
+    
+    .artisan-name {
+      font-size: 1.8rem;
+    }
+    
+    .artisan-details {
+      flex-direction: column;
+    }
+  }
+  
+  @include sm {
+    .artisan-page {
+      .artisan-details {
+        flex-direction: row;
+      }
+    }
+  }
+}

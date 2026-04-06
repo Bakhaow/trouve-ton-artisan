@@ -1,0 +1,17 @@
+require('dotenv').config();
+
+const { Sequelize } = require('sequelize');
+
+// Utiliser SQLite pour le développement local
+const sequelize = new Sequelize({
+  dialect: 'sqlite',
+  storage: './database.sqlite',
+  logging: process.env.NODE_ENV === 'development' ? console.log : false,
+  define: {
+    timestamps: true,
+    underscored: true,
+    freezeTableName: true
+  }
+});
+
+module.exports = sequelize;

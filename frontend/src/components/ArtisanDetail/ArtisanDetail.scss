@@ -1,0 +1,83 @@
+.artisan-detail-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 24px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  }
+}
+
+.artisan-detail-card-header {
+  padding: 24px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.artisan-detail-card-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin: 0 0 12px 0;
+  color: #333;
+}
+
+.artisan-detail-card-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.artisan-detail-card-image {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  background: linear-gradient(180deg, #f0f0f0 0%, #e0e0e0 100%);
+}
+
+.artisan-detail-card-info {
+  padding: 24px;
+}
+
+.artisan-detail-card-rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.artisan-detail-card-rating img {
+  height: 20px;
+  width: 20px;
+}
+
+.artisan-detail-card-meta {
+  margin-bottom: 16px;
+}
+
+.artisan-detail-meta-item {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.artisan-detail-meta-label {
+  font-weight: 600;
+  color: #666;
+  min-width: 100px;
+}
+
+.artisan-detail-card-description {
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.artisan-detail-card-actions {
+  display: flex;
+  gap: 12px;
+}

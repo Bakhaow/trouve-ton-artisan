@@ -1,0 +1,117 @@
+@import '../responsive';
+
+.header {
+  background-color: $primary-color;
+  color: $text-light;
+  box-shadow: $shadow-medium;
+  
+  .toolbar {
+    padding: 0;
+  }
+  
+  .logo-link {
+    display: flex;
+    align-items: center;
+    margin-right: $spacing-large;
+    
+    .logo {
+      height: 50px;
+      width: auto;
+    }
+  }
+  
+  .desktop-nav {
+    display: flex;
+    flex-grow: 1;
+    gap: $spacing-medium;
+    
+    .nav-button {
+      color: $text-light;
+      font-weight: 500;
+      padding: $spacing-small $spacing-medium;
+      
+      &:hover {
+        background-color: rgba(255, 255, 255, 0.1);
+      }
+    }
+  }
+  
+  .search-form {
+    margin-left: auto;
+    margin-right: $spacing-large;
+    
+    .search-input {
+      background-color: rgba(255, 255, 255, 0.1);
+      border-radius: $border-radius;
+      
+      input {
+        color: $text-light;
+        padding-left: $spacing-small;
+      }
+      
+      fieldset {
+        border-color: rgba(255, 255, 255, 0.3);
+      }
+    }
+  }
+  
+  .mobile-menu-button {
+    display: none;
+  }
+  
+  .mobile-nav {
+    display: none;
+  }
+  
+  @include xs {
+    .desktop-nav {
+      display: none;
+    }
+    
+    .mobile-menu-button {
+      display: block;
+    }
+    
+    .search-form {
+      display: none;
+    }
+    
+    .mobile-nav {
+      display: flex;
+      flex-direction: column;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background-color: $primary-color;
+      z-index: $z-index-high;
+      padding: $spacing-medium;
+      
+      .mobile-nav-button {
+        color: $text-light;
+        justify-content: flex-start;
+        padding: $spacing-small 0;
+        text-align: left;
+      }
+    }
+  }
+  
+  @include sm {
+    .search-form {
+      display: block;
+      width: 200px;
+    }
+    
+    .mobile-menu-button {
+      display: none;
+    }
+    
+    .mobile-nav {
+      display: none;
+    }
+    
+    .desktop-nav {
+      display: flex;
+    }
+  }
+}

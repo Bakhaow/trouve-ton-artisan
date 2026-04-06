@@ -1,0 +1,40 @@
+@import "../responsive";
+.not-found-page {
+  min-height: 80vh;
+  @include flex-column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: $spacing-large;
+  
+  .not-found-content {
+    max-width: 600px;
+  }
+  
+  .not-found-title {
+    font-size: 5rem;
+    color: $primary-color;
+    margin-bottom: $spacing-medium;
+  }
+  
+  .not-found-subtitle {
+    color: $dark-color;
+    margin-bottom: $spacing-small;
+  }
+  
+  .not-found-message {
+    color: $text-color;
+    margin-bottom: $spacing-xlarge;
+  }
+  
+  .home-button {
+    padding: $spacing-small $spacing-xlarge;
+    font-size: 1.1rem;
+  }
+  
+  @include xs {
+    .not-found-title {
+      font-size: 3rem;
+    }
+  }
+}
